@@ -24,6 +24,31 @@ My work spans **Applied AI, Agentic Engineering, Data Intelligence, Enterprise A
 | **Industrial Automation & MES** | ISA-95 L0–L4, RAMI 4.0, SCADA, ERP/MES, PLC/IT-OT integration |
 | **Leadership & Value** | P&L, portfolio ROI, team development, enterprise solutions and customer outcomes |
 
+## Flagship Engineering Projects
+
+> **Public project briefs · private source code.** These are controlled research and engineering initiatives, not claims of customer production deployment. The implementation repositories remain private.
+
+| Project | Engineering focus | What an external reviewer can assess |
+| --- | --- | --- |
+| **EPOC-0001 · ExecutiveVoiceLab** | **Applied AI · Agentic AI SDLC · Model Integrity & Assurance** | Multi-agent workflow design; RAG/model evaluation; deterministic quality gates; trace/span observability; red-team controls; cost-per-request methodology |
+| **EPOC-0006 · Digital Manufacturing Lab** | **MES · Industry 4.0 / 5.0 · ISA-95 L0–L4 · RAMI 4.0** | OT/IT integration architecture; ERP/MES/SCADA/PLC interoperability; incremental vertical slices; regression/security tests; TOGAF/ADR governance; reliability engineering |
+
+**Engineering evidence vs. claims:** tests, benchmarks and release statuses must link to sanitized run records before displaying performance claims. No private URLs, customer data, industrial configurations, secrets, proprietary CAD or source code are exposed here.
+
+**Reference architecture of delivery**
+
+```text
+Business objectives & acceptance criteria
+              ↓
+Architecture / ADRs → AI-accelerated SDLC
+              ↓
+Specialist agents → Build → Test → Correct
+              ↓
+Security + deterministic QA + human release approval
+              ↓
+Telemetry: traces / latency / quality / cost / reliability
+```
+
 ## Featured Public Repositories
 
 1. [Executive portfolio](https://github.com/guillermo-gomez/portfolio) — overview and evidence register
@@ -33,20 +58,28 @@ My work spans **Applied AI, Agentic Engineering, Data Intelligence, Enterprise A
 5. [Architecture Decision Record](https://github.com/guillermo-gomez/architecture-decision-record) — **upstream reference** for ADR patterns
 6. [Construcción de aplicaciones IA](https://github.com/guillermo-gomez/construccion-aplicaciones-ia) — **classroom scaffold**, not a deployed product
 
-**EPOC-0006 Manufacturing Lab:** ongoing **private** MES/industrial automation R&D with vertical slice delivery, automated testing and IT/OT reference architecture. Public overview only, no source-code disclosure. [Explore portfolio context](https://github.com/guillermo-gomez/portfolio).
-
 > `RAG_DeepSeek` remains an empty public repo at audit time, so it is not featured until its contents are ready.
 
 ## Metrics & Engineering Evidence
 
 [**View Git activity, charts, DORA scorecard, SRE, SLI/SLO/SLA, RTO/RPO and DR**](https://github.com/guillermo-gomez/portfolio/blob/portfolio-executive-refresh-2026/ENGINEERING_METRICS.md)
 
-```mermaid
-pie showData
-    title GitHub accessible repositories (snapshot)
-    "Public" : 41
-    "Private" : 10
-```
+**Observed GitHub inventory:** ![Public repos](https://img.shields.io/badge/Public_repos-41-2367AE) ![Private repos](https://img.shields.io/badge/Private_repos-10-7951A8) ![Sampled commits](https://img.shields.io/badge/Repository_history_sample-108-32875D) ![PR](https://img.shields.io/badge/Portfolio_draft_PR-1-C57929)
+
+### Selected repository commit history
+
+| Repository history (all authors) | Commits | Relative volume |
+| --- | ---: | --- |
+| Cloud Lakehouse | **38** | ███████████████████ |
+| AI / LLM Architect | **36** | ██████████████████ |
+| Picking Route | **22** | ███████████ |
+| Portfolio (prior baseline) | **9** | █████ |
+| RAG Basic | **3** | ██ |
+| **Five-repository sample** | **108** | |
+
+*These repository-level counts include possible upstream/fork contributions, are not personally authored commit totals and are not live DORA measurements. Snapshot: November 2026.*
+
+
 
 **Evidence policy:** Historical repository commit counts are not necessarily original authorship. Agentic SDLC productivity, DORA rates, real uptime, recovery performance and financial impact require measured operational evidence; do not mistake targets and lab results for production outcomes.
 
@@ -62,4 +95,4 @@ pie showData
 
 *An evidence-first executive and technical portfolio for external reviewers. Confidential and third-party code remain protected.*
 
-<!-- To display this file on the GitHub profile itself, create a public repository named exactly guillermo-gomez in the guillermo-gomez account and copy this content into its root README.md. This portfolio file alone does not display as the GitHub profile README. -->
+
